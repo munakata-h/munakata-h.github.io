@@ -1,0 +1,3 @@
+[submodule "rika-chan"]
+	path = rika-chan
+	url = https://github.com/munakata-h/rika-chan.git

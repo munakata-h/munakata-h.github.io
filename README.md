@@ -1,6 +1,6 @@
 munakata-h.github.io/  
 ├── index.html   ← トップページ  
-　　└── rika-chan　　← Rika-chanギャラリーを見る  
+　　└── rika-chan　　← Rika-chanギャラリー（Gitサブモジュール）\
 　　　　"https://munakata-h.github.io/rika-chan/"  
 ├── novel.html   ← ★★★ 小説の部屋 ★★★  
 |  
